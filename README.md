@@ -87,6 +87,7 @@ Build, integrate or query prediction markets.
 - [**Polymarket API & docs**](https://docs.polymarket.com/) 📖 — REST/CLOB and Gamma market APIs for reading markets and placing orders.
 - [**Azuro Protocol (GitHub)**](https://github.com/Azuro-protocol) 📖 — SDK, subgraphs and contracts for building on the Azuro liquidity layer.
 - [**Gnosis conditional-tokens-contracts**](https://github.com/gnosis/conditional-tokens-contracts) 📖 — Solidity contracts for splitting, merging and redeeming outcome tokens.
+- [**@siebly/hyperliquid-api**](https://github.com/sieblyio/hyperliquid-api) 📖 — TypeScript SDK for Node.js and browsers that reads Hyperliquid HIP-4 outcome markets (`outcomeMeta`, `settledOutcome`) and resolves outcome assets for orders, alongside perps and spot.
 
 ---
 
