@@ -52,6 +52,7 @@ Consumer-facing venues where you can trade outcomes directly.
 | **Sapience (Foil)** 🔓 | AMM | Base, Ethereum | Markets on on-chain "resources" such as gas and blobspace; UMA-resolved | 🟢 Live | [foil.xyz](https://foil.xyz/) |
 | **Melbo** 🔓 | Third-party on-chain liquidity protocol | Polygon | Melbo is a non-custodial interface to prediction markets: trade Yes/No shares on real-world events, where the price shows the market's probability. | 🟢 Live | [melbo.io](https://melbo.io/) |
 | **Perpex Predictions** 🔓 | Order book (Hyperliquid HIP-4) | Hyperliquid L1 | Self-custodial iOS/Android/web app for Hyperliquid's native HIP-4 outcome markets (crypto, sports, macro); live odds, settled in USDC from your Hyperliquid spot balance | 🟢 Live | [perpex.co/predictions](https://perpex.co/predictions) |
+| **Truth Markets** 🔓 | Evidence-weighted resolution (Yes/No positions) | Solana | Yes/No markets on disputed questions; submitted evidence is weighed by private, stake-weighted commit-reveal votes; graded resolution | 🟡 Beta | [app.truth.markets](https://app.truth.markets/) |
 
 > Building an on-chain prediction-market app? Open a PR — neutral, accurate descriptions only.
 
